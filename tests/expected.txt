@@ -1,0 +1,18 @@
+$ python3 xmlcut.py --header tests/books.xml book @id title price price/@cur
+@id	title	price	price/@cur
+b1	Red & Blue	9.50	EUR
+b2	Two lines		
+exit 0
+$ python3 xmlcut.py tests/books.xml title
+Red & Blue
+Two lines
+exit 0
+$ python3 xmlcut.py tests/books.xml film
+tests/books.xml: no <film> elements
+exit 1
+$ python3 xmlcut.py tests/broken.xml book
+tests/broken.xml: not valid XML: mismatched tag: line 1, column 14
+exit 2
+$ python3 xmlcut.py tests/tab.xml i @a .
+x y z	t
+exit 0

@@ -1,0 +1,5 @@
+python3 xmlcut.py --header tests/books.xml book @id title price price/@cur
+python3 xmlcut.py tests/books.xml title
+python3 xmlcut.py tests/books.xml film
+python3 xmlcut.py tests/broken.xml book
+python3 xmlcut.py tests/tab.xml i @a .

@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<shop xmlns="http://example.com/s">
+ <book id="b1"><title>Red &amp; Blue</title><price cur="EUR">9.50</price></book>
+ <book id="b2"><title>Two
+  lines</title></book>
+</shop>
